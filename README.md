@@ -1,4 +1,3 @@
-## Overview
 
 ParentDAO is a decentralized autonomous organization (DAO) designed to facilitate collaborative funding for schools through parent contributions. The system enables transparent, democratic decision-making for school funding initiatives while ensuring accountability and fair distribution of resources.
 
